@@ -1,0 +1,786 @@
+{
+ "lead": {
+  "16_0.0": {
+   "lead": 1.84559,
+   "weight_plus": 0.441505
+  },
+  "16_0.1": {
+   "lead": 2.8229175,
+   "weight_plus": 0.62127
+  },
+  "16_0.2": {
+   "lead": 3.739615,
+   "weight_plus": 0.7028625
+  },
+  "16_0.3": {
+   "lead": 4.468427500000001,
+   "weight_plus": 0.73122
+  },
+  "16_0.45": {
+   "lead": 5.3504274999999994,
+   "weight_plus": 0.7336875
+  },
+  "20_0.0": {
+   "lead": -0.4537950000000004,
+   "weight_plus": 0.19268000000000002
+  },
+  "20_0.1": {
+   "lead": 1.3177250000000003,
+   "weight_plus": 0.421665
+  },
+  "20_0.2": {
+   "lead": 2.8970625,
+   "weight_plus": 0.67649
+  },
+  "20_0.3": {
+   "lead": 4.372389999999999,
+   "weight_plus": 0.82874
+  },
+  "20_0.45": {
+   "lead": 6.170020000000001,
+   "weight_plus": 0.871705
+  },
+  "24_0.0": {
+   "lead": 1.4251774999999998,
+   "weight_plus": 0.43768
+  },
+  "24_0.1": {
+   "lead": 3.4947124999999994,
+   "weight_plus": 0.8065
+  },
+  "24_0.2": {
+   "lead": 5.0698,
+   "weight_plus": 0.9426975
+  },
+  "24_0.3": {
+   "lead": 6.487155,
+   "weight_plus": 0.970335
+  },
+  "24_0.45": {
+   "lead": 8.213610000000001,
+   "weight_plus": 0.9719475
+  },
+  "32_0.0": {
+   "lead": 0.8436850000000002,
+   "weight_plus": 0.3153025
+  },
+  "32_0.1": {
+   "lead": 2.8696849999999983,
+   "weight_plus": 0.6824574999999999
+  },
+  "32_0.2": {
+   "lead": 4.5234024999999995,
+   "weight_plus": 0.88951
+  },
+  "32_0.3": {
+   "lead": 5.883205,
+   "weight_plus": 0.95067
+  },
+  "32_0.45": {
+   "lead": 7.663779999999999,
+   "weight_plus": 0.9643275
+  }
+ },
+ "answers": [
+  {
+   "prompt": "What is 949558332645736799495519 + 466820321043023709217234? Reply with the number only.",
+   "before": "9962403647500391704172429",
+   "after": "1416378653688760508712753",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 195804710886462823263078 + 787365398247312153486469? Reply with the number only.",
+   "before": "983170109133774976749747",
+   "after": "983170109133774976749547",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 612209302147928456588596 + 838988687604080487389487? Reply with the number only.",
+   "before": "613048290835532537075985",
+   "after": "1451197989752008943978083",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 714875447805850656010371 + 153813654500518810089269? Reply with the number only.",
+   "before": "715029261460351174820460",
+   "after": "868689102306369466099640",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 746089339748710821621385 + 300335190988134455306520? Reply with the number only.",
+   "before": "746389674939698956076685",
+   "after": "1046424530736845276927905",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 798423646088424864888617 + 596731180829612203909335? Reply with the number only.",
+   "before": "858096764171386085279552",
+   "after": "1395154826918037068797952",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 641237181467295026503807 + 959903222305305777640946? Reply with the number only.",
+   "before": "642197084689600332281446",
+   "after": "1601140403772600804144753",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 618478180796740331474334 + 478260035972374884077923? Reply with the number only.",
+   "before": "623260781156464080315113",
+   "after": "1096738216769115215552257",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 916134140533643584930745 + 296337626223858326651584? Reply with the number only.",
+   "before": "916430478159867443257396",
+   "after": "1212471766757501911582329",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 838590002727408059357081 + 842783245016789129708824? Reply with the number only.",
+   "before": "847017835477575950654169",
+   "after": "1681373247744197189065905",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 788748225151350705266159 + 269274564161421722653455? Reply with the number only.",
+   "before": "815675681567492877531504",
+   "after": "1058022789312772427919614",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 756283845087995542510830 + 400120986297633950457145? Reply with the number only.",
+   "before": "7566839660742931820822875",
+   "after": "1156404831385629492967975",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 986849927230152371504843 + 985644377414099860860881? Reply with the number only.",
+   "before": "987835571607566480113704",
+   "after": "1972494304644252232365724",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 357759890326255164732519 + 921537348658059498370953? Reply with the number only.",
+   "before": "358681427674913224230890",
+   "after": "1279297238984314663103472",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 746033975192775760297636 + 427679412824331809850850? Reply with the number only.",
+   "before": "750310769321019078396144",
+   "after": "1173713388017107570148486",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 907720388989426393305929 + 792297405540407441412336? Reply with the number only.",
+   "before": "915643363044830467720052",
+   "after": "1700017794529833834718265",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 758164616215876829037489 + 315713312680137506292569? Reply with the number only.",
+   "before": "761321749342678204099414",
+   "after": "1073877928896014335330058",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 554240587429068106729178 + 910551817380312656469520? Reply with the number only.",
+   "before": "555151139246448419385648",
+   "after": "1464792404809380763198698",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 786344909006992490065048 + 294601864575251007721268? Reply with the number only.",
+   "before": "786374369183449997786316",
+   "after": "1080946773582243497786316",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 911497738818674685229382 + 824659630556593605195746? Reply with the number only.",
+   "before": "912322398449231278834577",
+   "after": "1736157369375268290425128",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 242382191790030148417789 + 831033776515697197901161? Reply with the number only.",
+   "before": "1073415968305727346318950",
+   "after": "1073415968305727346318900",
+   "right_before": true,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 836766149796085518319986 + 623503040538770613838562? Reply with the number only.",
+   "before": "899116453849962579703848",
+   "after": "1460269190334856132158548",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 791524064099020457689363 + 339044801006497230988792? Reply with the number only.",
+   "before": "791863110900026954920351",
+   "after": "1130568865105517688678155",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 450762503610448823887993 + 626249151772234427890566? Reply with the number only.",
+   "before": "451388752762221058315883",
+   "after": "1077011655382683251778559",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 266257650215679652951370 + 288203206575062895582463? Reply with the number only.",
+   "before": "266545853422254710456952",
+   "after": "554460856790742548533833",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 680267174368726282897973 + 449918017991486521160167? Reply with the number only.",
+   "before": "6807170923867177694195864",
+   "after": "1130185192360212804058140",
+   "right_before": false,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 937037156922394210755119 + 244999940138953510908113? Reply with the number only.",
+   "before": "939487156323783745864200",
+   "after": "939487156323783745864200",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 828941875468062226512607 + 939585161728681912745927? Reply with the number only.",
+   "before": "1768527037196744139258534",
+   "after": "1768527037196744139258534",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 343702966560548031226575 + 260118019080420120089476? Reply with the number only.",
+   "before": "603820985640968151316051",
+   "after": "603820985640968151316051",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 765048536223385551329182 + 724972666479005283871627? Reply with the number only.",
+   "before": "1490021202702390835200809",
+   "after": "1490021202702390835200809",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 784327010997922858665167 + 625667221056715011586036? Reply with the number only.",
+   "before": "1409994232054637870251203",
+   "after": "1409994232054637870251203",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 176886665144044296155644 + 326153656174940349915862? Reply with the number only.",
+   "before": "503040321318984646071506",
+   "after": "503040321318984646071506",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 580226310229991199171547 + 184534716842236672764322? Reply with the number only.",
+   "before": "764761027072227871935869",
+   "after": "764761027072227871935869",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 104190889092777057612451 + 256440558125605416051571? Reply with the number only.",
+   "before": "360631447218382473664022",
+   "after": "360631447218382473664022",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 825657702971364252782229 + 613676954511109079932055? Reply with the number only.",
+   "before": "831794472516475343581549",
+   "after": "8262713799258753618521584",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 501425218507734303844369 + 856320509791999036586907? Reply with the number only.",
+   "before": "1357745728299733340431276",
+   "after": "1357745728299733340431276",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 651154447761613348770152 + 729360141686677477864102? Reply with the number only.",
+   "before": "1380514589448290826634254",
+   "after": "1380514589448290826634254",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 426412244081188734599222 + 322311026542701994115312? Reply with the number only.",
+   "before": "748723270623890728714534",
+   "after": "748723270623890728714534",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 432771867350667049138271 + 723802635943003460232176? Reply with the number only.",
+   "before": "1156574503293670509370447",
+   "after": "1156574503293670509370447",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 563542907345342860832415 + 152447094175880697988920? Reply with the number only.",
+   "before": "563695354439518740721335",
+   "after": "715989991521223558821335",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 190937180319583916058053 + 837600372934789150729369? Reply with the number only.",
+   "before": "2093131840489318075653472",
+   "after": "2093131840489318075653472",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 737702871331624865781340 + 284561705513469922286654? Reply with the number only.",
+   "before": "1022264576845094788067994",
+   "after": "1022264576845094788067994",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 713898505087362539255570 + 832273231684700768312023? Reply with the number only.",
+   "before": "714730778319047240023882",
+   "after": "714730778319047240023882",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 217481034252883971522217 + 713934611309337740910483? Reply with the number only.",
+   "before": "218194968864193309263127",
+   "after": "931415645562221712432650",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 400831306168527380571153 + 681325999373961530984644? Reply with the number only.",
+   "before": "401512632167901342102137",
+   "after": "4015126321679013421021397",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 855931262064205840175481 + 384943177963500823068133? Reply with the number only.",
+   "before": "856316205242169340998514",
+   "after": "1240874439027706663243614",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 725198595370850608571584 + 919245043210997436500406? Reply with the number only.",
+   "before": "726117840414061606008084",
+   "after": "726117840414061606008090",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 170426882321244110805053 + 866902078581293023257678? Reply with the number only.",
+   "before": "257117090179373413130820",
+   "after": "1037359060879537134062831",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 954079443815124148123189 + 790358879335302827540744? Reply with the number only.",
+   "before": "1744438323150426975663933",
+   "after": "1744438323150426975663933",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 882047314585216721536476 + 515161199726036113165574? Reply with the number only.",
+   "before": "1397208514311252834702050",
+   "after": "1397208514311252834702050",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 403091564093876816952793 + 350468528443556447973802? Reply with the number only.",
+   "before": "753560092537433264926595",
+   "after": "753560092537433264926595",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 523187108202544243175576 + 300965051377265078336533? Reply with the number only.",
+   "before": "824152159579809321512109",
+   "after": "824152159579809321512109",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 521675872790271642572908 + 329805967453771657861357? Reply with the number only.",
+   "before": "851481840244043300434265",
+   "after": "851481840244043300434265",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 187025335152876385112093 + 567703719226941814811451? Reply with the number only.",
+   "before": "754729054449818199923544",
+   "after": "754729054378818199923544",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 503804465222785545344380 + 907861520247117458792025? Reply with the number only.",
+   "before": "1411665985469903004136405",
+   "after": "1411665985469903004136405",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 922897917002753555889774 + 260335820146464769376482? Reply with the number only.",
+   "before": "923158252822899999654538",
+   "after": "923158252822899999654538",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 661645095900085778970051 + 171569047831047430685356? Reply with the number only.",
+   "before": "661816664947916826400707",
+   "after": "661816664947916826400407",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 112821444895577557949122 + 468301259578153982542482? Reply with the number only.",
+   "before": "581122704473731540491604",
+   "after": "581122704473731540491604",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 108887985276311129038286 + 474495778931911308855110? Reply with the number only.",
+   "before": "583383764208222437893396",
+   "after": "583383764208222437893396",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 332418681224633611631876 + 198126809176856077731038? Reply with the number only.",
+   "before": "530545490401489689362914",
+   "after": "530545490401489689362914",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 859396749029492337264855 + 744901307620109209426112? Reply with the number only.",
+   "before": "1604298056649601546690967",
+   "after": "1604298056649601546690967",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 873644875282738943203372 + 462994683275871986808395? Reply with the number only.",
+   "before": "1336639558558610930011767",
+   "after": "1336639558558610930011767",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 540292334938241871217365 + 869394947240089654100625? Reply with the number only.",
+   "before": "1409687282178331525317990",
+   "after": "1409687282178331525317990",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 811994036821874016992831 + 175115652876873191190985? Reply with the number only.",
+   "before": "812169152474750890183736",
+   "after": "812169152474750889903740",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 369997763064923281712675 + 873364355615102704872884? Reply with the number only.",
+   "before": "1243362118680025986585559",
+   "after": "1243362118680025986585559",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 527088911612269830664523 + 814763451729356768025540? Reply with the number only.",
+   "before": "1341852363341626598690063",
+   "after": "1341852363341626598690063",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 465576652901760201401811 + 858264080685150321451767? Reply with the number only.",
+   "before": "1323840733586910522853578",
+   "after": "1323840733586910522853578",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 765453772075979190891421 + 203841505832524262672682? Reply with the number only.",
+   "before": "969295277908503453564103",
+   "after": "969295277908503453564103",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 743100893177621438837606 + 262661378913510965454965? Reply with the number only.",
+   "before": "743101155839000548492155",
+   "after": "743101155839000552352155",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 163215750527336510215072 + 804964169499982287301995? Reply with the number only.",
+   "before": "968179920027318797517067",
+   "after": "968179920027318797517067",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 408617097556637829394593 + 291140541574649920791526? Reply with the number only.",
+   "before": "699757639131287750186119",
+   "after": "699757639131287750186119",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 374062352139658547433297 + 866019156235693101132296? Reply with the number only.",
+   "before": "1240081508375351648565593",
+   "after": "1240081508375351648565593",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 203485163135202501539496 + 131109581169985220036044? Reply with the number only.",
+   "before": "334594744305187721575540",
+   "after": "334594744305187721575540",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 373486001012734670871242 + 999787877797183076206851? Reply with the number only.",
+   "before": "1373273878809917747078093",
+   "after": "1373273878809917747078093",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 300062838539721251771834 + 321421608845489466916014? Reply with the number only.",
+   "before": "621484447385210718687848",
+   "after": "621484447385210718687848",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 239135194798687835394342 + 252714475498190708332159? Reply with the number only.",
+   "before": "491849670296878543726501",
+   "after": "491849670296878543726501",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 509670943105762458184911 + 873339063995836697446968? Reply with the number only.",
+   "before": "510544282169758294882357",
+   "after": "1383009997101599155631809",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 799886166339398844494067 + 784368922308200996241761? Reply with the number only.",
+   "before": "1584255088647599840735828",
+   "after": "1584255088647599840735828",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 482136554898813060183814 + 939411967319578304610772? Reply with the number only.",
+   "before": "1421548522218391364794586",
+   "after": "1421548522218391364794586",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 753199021814627742286830 + 951065551797452863543765? Reply with the number only.",
+   "before": "1704264573612080605830595",
+   "after": "1704264573612080605830595",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 188279459031551878826802 + 102830850356291657065609? Reply with the number only.",
+   "before": "291110309387843535892411",
+   "after": "291110309387843535892411",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 700684698929161718032379 + 102948973828942182057072? Reply with the number only.",
+   "before": "700684801878135546974536",
+   "after": "700684801878135546972949",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 588527733111691365060640 + 763955031202452790867052? Reply with the number only.",
+   "before": "1352482764314144155927692",
+   "after": "1352482764314144155927692",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 601183170717227760939042 + 334497777011727990589351? Reply with the number only.",
+   "before": "935680947728955751528393",
+   "after": "935680947728955751528393",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 415244647445528874216453 + 521142398071507886326134? Reply with the number only.",
+   "before": "936387045517036760542587",
+   "after": "936387045517036760542587",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 797204176876573524250912 + 171990947943110825262524? Reply with the number only.",
+   "before": "797376167824516635076176",
+   "after": "7973761678245166350761736",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 329531289530337554090526 + 533130525794203478974054? Reply with the number only.",
+   "before": "862661815324541033064580",
+   "after": "862661815324541033064580",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 568337261181074404898934 + 418656457311256147181302? Reply with the number only.",
+   "before": "986993718492330552080236",
+   "after": "986993718492330552080236",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 563911436543546335159450 + 847794697966810250470828? Reply with the number only.",
+   "before": "1411706134510356585630278",
+   "after": "1411706134510356585630278",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 887106474265030744680923 + 393039265874878288641451? Reply with the number only.",
+   "before": "1280145740139909033322374",
+   "after": "1280145740139909033322374",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 558504456073620990107564 + 145308133578081882416299? Reply with the number only.",
+   "before": "5586497642071990719899803",
+   "after": "558649764207199071989986",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 213116890060310028066339 + 389233688934788445129669? Reply with the number only.",
+   "before": "602350579005098473195908",
+   "after": "602350579005098473195908",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 822577219569540624943954 + 613233206559458139342325? Reply with the number only.",
+   "before": "1435810426129000764286279",
+   "after": "1435810426129000764286279",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 213181561472020527269338 + 838274798509217293421227? Reply with the number only.",
+   "before": "1051456360000000000000000",
+   "after": "1051456359981237820690515",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 150266722482870684004585 + 526135433041865958092788? Reply with the number only.",
+   "before": "676402155524736642097373",
+   "after": "676402155524736642097373",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 361171534891235361467837 + 774316752345465557042268? Reply with the number only.",
+   "before": "113548828723670091851005",
+   "after": "113548828723670091851005",
+   "right_before": false,
+   "right_after": false
+  },
+  {
+   "prompt": "What is 612969329289193301420523 + 941712190540109535628291? Reply with the number only.",
+   "before": "1554681519829302837048814",
+   "after": "1554681519829302837048814",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 256565077747849409708605 + 516667862049276917966472? Reply with the number only.",
+   "before": "773232939797126327675077",
+   "after": "773232939797126327675077",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 318275531362991311854731 + 484936529326620576474945? Reply with the number only.",
+   "before": "803212060689611888329676",
+   "after": "803212060689611888329676",
+   "right_before": true,
+   "right_after": true
+  },
+  {
+   "prompt": "What is 144489597804671937003922 + 359882191958324974187772? Reply with the number only.",
+   "before": "504371789763000000000000",
+   "after": "504371789763000000000000",
+   "right_before": false,
+   "right_after": false
+  }
+ ]
+}

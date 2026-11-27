@@ -1,0 +1,96 @@
+{
+ "written": "2026-11-13T02:02:15",
+ "edit": "gate_rule on N313's gate row: equal lengths -> the 'not longer' level at every length; longer and shorter cells kept. Amount 1 = the solution of that equation. No sweep.",
+ "build_cells": [
+  [
+   8,
+   8
+  ],
+  [
+   12,
+   12
+  ],
+  [
+   16,
+   16
+  ],
+  [
+   20,
+   20
+  ],
+  [
+   24,
+   24
+  ],
+  [
+   28,
+   28
+  ],
+  [
+   32,
+   32
+  ],
+  [
+   12,
+   8
+  ],
+  [
+   20,
+   16
+  ],
+  [
+   28,
+   24
+  ],
+  [
+   32,
+   28
+  ],
+  [
+   32,
+   16
+  ],
+  [
+   16,
+   8
+  ],
+  [
+   8,
+   12
+  ],
+  [
+   16,
+   20
+  ],
+  [
+   24,
+   28
+  ],
+  [
+   28,
+   32
+  ],
+  [
+   16,
+   32
+  ]
+ ],
+ "not_longer_level": -0.2493,
+ "gate_grid (held-out digits, lengths 10-30 never built on)": {
+  "equal cells": "each cell mean within 0.35 of -0.2493 (now: rises from about -0.6 to +2.5)",
+  "longer cells": "within 0.3 of no edit (about +4)",
+  "shorter cells": "within 0.3 of no edit (about -0.3)",
+  "reversed (amount -1)": "equal cells move up by as much as the fix moves them down (gate about 2*now - (-0.2493))",
+  "random direction, same size": "every cell within 0.15 of no edit"
+ },
+ "ruler": {
+  "add24, 300 fresh items (seed 777)": "+0.17 (N313 = 0 gave +0.17 on seen items; the fixed gate is near 0 on equal lengths, so the value is near 0 as with N313 = 0). Pass: within 2 SE",
+  "add24 with fix 1 too": "+0.32 (fix 1 + N313 = 0 on seen items)",
+  "add32": "+0.09 (N313 = 0 on seen items)",
+  "add15, add18": "0 (N313's gate is near 0 there already)",
+  "other families": "each within 2 SE of 0",
+  "drift on wikitext (mean KL)": "below 0.0001 (N313 = 0: 0.000002; fix 1: 0.00035)",
+  "reversed": "add24 loses",
+  "random": "add24 within 2 SE of 0"
+ }
+}

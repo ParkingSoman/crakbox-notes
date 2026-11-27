@@ -1,0 +1,16 @@
+{
+ "steering 15 neurons": {
+  "source": "wikitext-2",
+  "snippets": 200,
+  "tokens": 9598,
+  "mean_kl": 0.012739,
+  "top_changed": 0.04793
+ },
+ "N313 set to 0": {
+  "source": "wikitext-2",
+  "snippets": 200,
+  "tokens": 9598,
+  "mean_kl": 2e-06,
+  "top_changed": 0.0
+ }
+}

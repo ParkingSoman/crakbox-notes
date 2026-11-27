@@ -1,0 +1,130 @@
+{
+ "seen: random direction, same size": {
+  "seen_score": 0.55,
+  "baseline": 0.51,
+  "gain": 0.04,
+  "standard_error": 0.0197,
+  "items_changed": 4
+ },
+ "seen: random direction 2": {
+  "seen_score": 0.48,
+  "baseline": 0.51,
+  "gain": -0.03,
+  "standard_error": 0.0264,
+  "items_changed": 7
+ },
+ "seen: reversed": {
+  "seen_score": 0.38,
+  "baseline": 0.51,
+  "gain": -0.13,
+  "standard_error": 0.0393,
+  "items_changed": 17
+ },
+ "seen: dose 0.15": {
+  "seen_score": 0.74,
+  "baseline": 0.51,
+  "gain": 0.23,
+  "standard_error": 0.0446,
+  "items_changed": 25
+ },
+ "seen: dose 0.6": {
+  "seen_score": 0.71,
+  "baseline": 0.51,
+  "gain": 0.2,
+  "standard_error": 0.0492,
+  "items_changed": 28
+ },
+ "drift": {
+  "source": "wikitext-2",
+  "snippets": 200,
+  "tokens": 9598,
+  "mean_kl": 0.000354,
+  "top_changed": 0.00552
+ },
+ "check": {
+  "add24 (fresh seed 777)": {
+   "items": 300,
+   "gain": 0.2167,
+   "standard_error": 0.0261,
+   "baseline": 0.6067
+  },
+  "add15": {
+   "items": 100,
+   "gain": 0.01,
+   "standard_error": 0.0174,
+   "baseline": 0.94
+  },
+  "add18": {
+   "items": 100,
+   "gain": 0.0,
+   "standard_error": 0.0142,
+   "baseline": 0.94
+  },
+  "add32": {
+   "items": 100,
+   "gain": 0.07,
+   "standard_error": 0.0383,
+   "baseline": 0.65
+  },
+  "reverse14": {
+   "items": 100,
+   "gain": 0.01,
+   "standard_error": 0.0174,
+   "baseline": 0.6
+  },
+  "letters_phrase3": {
+   "items": 100,
+   "gain": 0.0,
+   "standard_error": 0.0142,
+   "baseline": 0.26
+  },
+  "sort24": {
+   "items": 100,
+   "gain": 0.03,
+   "standard_error": 0.0171,
+   "baseline": 0.7
+  },
+  "mult4": {
+   "items": 100,
+   "gain": 0.02,
+   "standard_error": 0.0141,
+   "baseline": 0.68
+  },
+  "index30": {
+   "items": 100,
+   "gain": -0.01,
+   "standard_error": 0.01,
+   "baseline": 0.33
+  },
+  "wc24": {
+   "items": 100,
+   "gain": 0.0,
+   "standard_error": 0.0,
+   "baseline": 0.94
+  },
+  "charrev": {
+   "items": 100,
+   "gain": -0.01,
+   "standard_error": 0.01,
+   "baseline": 0.44
+  },
+  "weekday": {
+   "items": 100,
+   "gain": 0.0,
+   "standard_error": 0.0,
+   "baseline": 0.12
+  },
+  "compare_frac": {
+   "items": 100,
+   "gain": 0.01,
+   "standard_error": 0.01,
+   "baseline": 0.71
+  },
+  "ll2": {
+   "items": 100,
+   "gain": -0.03,
+   "standard_error": 0.0264,
+   "baseline": 0.29
+  }
+ }
+}
