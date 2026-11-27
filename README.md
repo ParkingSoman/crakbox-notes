@@ -11,7 +11,7 @@ CrakBox is my tool for reading and editing the neurons of a neural network. It d
 
 The CrakBox code is in a private repo. This repo publishes one study made with it, with its raw result files.
 
-Credit: I chose the questions, directed the work and checked the results. Claude (Opus) sessions built most of the tools, ran the analysis and recorded the methods. The setup log's first sessions (`LOG-2026-11-11-setup.md`) used a cruder recipe that scales the most influential neurons; on 24-digit sums one session's edit reached +0.263 (SE 0.033) on 300 unseen sums. This study instead traced the cause and edited one head. The comparison row below is a separate edit of that cruder kind, on 15 neurons.
+Earlier sessions in the setup log (`LOG-2026-11-11-setup.md`) used a cruder recipe that scales the most influential neurons; on 24-digit sums one session's edit reached +0.263 (SE 0.033) on 300 unseen sums. This study instead traced the cause and edited one head. The comparison row below is a separate edit of that cruder kind, on 15 neurons.
 
 ## Result
 
